@@ -1,3 +1,9 @@
+# dz_crack · Discuz 哈希研究
+
+一个早期的 Discuz 哈希离线研究脚本，使用 Python 和 Excel 数据文件。
+
+An early Python research experiment involving offline Discuz password hashes and Excel data files.
+
 使用前先下载一个包：`pip install openpyxl`
 
 
