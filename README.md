@@ -1,17 +1,17 @@
-# dz_crack · Discuz 哈希研究
+# dz_crack · Discuz 历史密码存储研究
 
-一个早期的 Discuz 哈希离线研究脚本，使用 Python 和 Excel 数据文件。
+[English](./README_en.md)
 
-An early Python research experiment involving offline Discuz password hashes and Excel data files.
+这是一个围绕早期 Discuz 密码存储的历史研究仓库。保留的程序和表格体现了当时对哈希、盐值及样本整理的学习过程。
 
-使用前先下载一个包：`pip install openpyxl`
+## 适合谁看
 
+适合希望了解旧式网站账号存储为何值得审计的读者。可从这个案例了解为什么系统迁移时要梳理历史认证资料和密码存储方式。研究应使用自建样本或明确授权的数据。觉得这份历史记录有参考价值，欢迎点个 Star。
 
-## 金融与量化项目 | Finance and Quantitative Projects
+## 许可证
 
-如果你也关注金融市场、量化交易或交易工具，欢迎查看我在 [TokiQuantLab](https://github.com/TokiQuantLab) 发布的项目。
+[LICENSE](./LICENSE)
 
-I share financial market research and quantitative trading tools at [TokiQuantLab](https://github.com/TokiQuantLab).
+## 作者主页
 
-- [Toki Finance Daily · 财经日报](https://github.com/TokiQuantLab/toki-finance-daily) — 财经新闻、经济日历与市场数据，整理成日报长图和研究网页。 Market news, economic events, and technical data.
-- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单和管理仓位，提供模拟账户体验版。 MT5 charting, batch orders, and position management for demo accounts.
+[在 Toki 的 GitHub 主页查看其他作品](https://github.com/toki-plus)。
